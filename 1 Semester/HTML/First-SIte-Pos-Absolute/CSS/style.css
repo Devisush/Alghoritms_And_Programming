@@ -234,3 +234,19 @@ table {
 	font-size: 39px;
 	color: #1F1F1F;
 }
+
+.Section2 .OpenInfo {
+	position: absolute;
+	top: 241px;
+	left: 137px;
+	height: 157px;
+	width: 450px;
+	border-top: solid 1px #C2CDD8;
+	border-bottom: solid 1px #C2CDD8;
+}
+
+.Section2 .InfoImage {
+	position: absolute;
+	top: 17px;
+	left: 12px;
+}

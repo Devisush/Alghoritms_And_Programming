@@ -1,0 +1,111 @@
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+/*==========================================================*/
+
+@font-face {
+    font-family: Archangelsk;
+    src: url(../Fonts/ofont.ru_Archangelsk.ttf);
+}
+
+body {
+    margin: 0 auto;
+    max-width: 1920px;
+}
+
+.flexbox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 605px;
+    padding-top: 20px;
+    margin-bottom: 537px;
+}
+
+.right-flexbox {
+    display: flex;
+    gap: 40px;
+    height: 30px;
+    width: 30px;
+}
+
+header {
+    background-image: url("../img/background.jpg");
+    background-repeat: no-repeat;
+    width: 1920px;
+    height: 1000px;
+}
+
+.max-width {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+
+.yellow {
+    gap: 25px;
+    flex-direction: column;
+    align-items: center;
+    width: 624px;
+    height: 369px;
+    background-image: url("../img/yellow-rectangle.png");
+    background-repeat: no-repeat;
+    float: right;
+    font-size: 62px;
+    font-family: Archangelsk;
+}
+
+.yellow button {
+    font-size: 24px;
+    color: #F8F200;
+    background-color: black;
+    width: 272px;
+    height: 78px;
+    border: none;
+}
+
+.yellow-flexbox {
+    margin: 70px 0 0 70px;
+    gap: 40px
+}

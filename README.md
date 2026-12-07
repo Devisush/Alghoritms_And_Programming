@@ -25,3 +25,7 @@
 - [Фигма](https://www.figma.com/)
 
 - [mayerweb](https://meyerweb.com/eric/tools/css/reset/)
+
+- [Верстаем онлайн](https://verstaem.online/)
+
+- [Помощник flexbox tpverstak](https://tpverstak.ru/flex-cheatsheet/)
