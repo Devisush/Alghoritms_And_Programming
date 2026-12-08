@@ -1,0 +1,199 @@
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+/*==========================================================*/
+
+@font-face {
+    font-family: Cormorant;
+    src: url("../Fonts/Cormorant-VariableFont_wght.ttf");
+}
+
+@font-face {
+    font-family: OpenSans;
+    src: url("../Fonts/OpenSans-VariableFont_wdth\,wght.ttf");
+}
+
+header {
+    display: flex;
+    background-color: #1D2F30;
+    height: 75px;
+    padding-top: 20px;
+    padding-left: 165px;
+    max-width: 1275px;
+}
+
+.Logo {
+    max-width: 65px;
+    max-height: 20px;
+}
+
+header .Text-buttons {
+    display: flex;
+    margin-left: 125px;
+    width: 512px;
+    height: 24px;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    font-size: 16px;
+    font-family: OpenSans;
+}
+
+header .Image-buttons {
+    display: flex;
+    max-width: 24px;
+    max-height: 24px;
+    margin-left: 296px;
+    gap: 64px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/*==========================================================*/
+
+main {
+    background-color: #1D2F30;
+    max-width: 1440px;
+}
+
+.main-info {
+    height: 455px;
+    max-width: 1440px;
+    background-image: url("../img/Background.png");
+}
+
+h1 {
+    padding-top: 80px;
+    margin-left: 60px;
+    max-width: 688px;
+    font-family: Cormorant;
+    font-size: 60px;
+    font-weight: bold;
+    color: white;
+}
+
+.main-info p {
+    padding-top: 16px;
+    margin-left: 60px;
+    max-width: 688px;
+    font-family: OpenSans;
+    font-size: 16px;
+    line-height: 150%;
+    color: white;
+}
+
+.main-info a {
+    display: flex;
+    width: 140px;
+    padding-top: 24px;
+    padding-left: 60px;
+    gap: 8px;
+    font-family: OpenSans;
+    font-weight: bold;
+    font-size: 16px;
+    color: #BAE249;
+}
+
+/*==========================================================*/
+
+.figs {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 60px;
+    margin-left: 165px;
+    max-width: 1110px;
+}
+
+.figs article {
+    border: solid 1px black;
+    max-width: 255px;
+    height: 493px;
+    position: relative;
+}
+
+.figs .image-BG {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0B1919;
+    width: 255px;
+    height: 180px;
+}
+
+.figs .group {
+    position: absolute;
+    top: 16px;
+    left: 16px
+}
+
+
+.figs h2 {
+    margin-top: 16px;
+    margin-left: 16px;
+    font-family: Cormorant;
+    font-size: 24px;
+    color: white;
+}
+
+.figs p {
+    margin-top: 8px;
+    margin-left: 16px;
+    max-width: 223px;
+    font-family: OpenSans;
+    font-size: 16px;
+    line-height: 150%;
+    color: #899D9D;
+
+}
+
+.figs a {
+    position: absolute;
+    bottom: 24px;
+    left: 16px;
+    padding: 10px 28px 10px 28px;
+    font-family: OpenSans;
+    font-size: 16px;
+    color: #BAE249;
+    border: solid #BAE249 1px;
+}
